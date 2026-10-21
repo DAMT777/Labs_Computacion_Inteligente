@@ -1,0 +1,5 @@
+Comparación,Dif. media de accuracy,de de la diferencia,Pliegues donde RF gana,Pliegues donde RF pierde,Empates
+Random Forest - Árbol,+0.029,0.024,8 de 10,1 de 10,1
+Random Forest - Logistic Regression,-0.015,0.023,2 de 10,5 de 10,3
+Random Forest - K-NN,-0.008,0.022,3 de 10,5 de 10,2
+Random Forest - SVM,-0.014,0.027,2 de 10,7 de 10,1

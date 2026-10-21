@@ -1,0 +1,5 @@
+caso,real,predicho,prob_maligno,tipo
+86,1,0,0.245,FN (maligno perdido)
+193,1,0,0.437,FN (maligno perdido)
+385,1,0,0.204,FN (maligno perdido)
+73,1,0,0.116,FN (maligno perdido)

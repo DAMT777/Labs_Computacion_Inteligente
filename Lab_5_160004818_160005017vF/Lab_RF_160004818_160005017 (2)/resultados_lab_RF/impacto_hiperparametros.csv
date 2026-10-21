@@ -1,0 +1,6 @@
+hiperparámetro,valores probados,ROC-AUC medio mínimo,ROC-AUC medio máximo,rango
+min_samples_leaf,8,0.9837,0.9877,0.0041
+max_depth,2,0.9845,0.9864,0.0019
+max_features,4,0.9851,0.987,0.0018
+criterion,2,0.985,0.9863,0.0013
+max_samples,2,0.9852,0.9863,0.0011
